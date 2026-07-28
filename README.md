@@ -22,6 +22,8 @@ The app features a modern **Glassmorphism UI** with an animated gradient backgro
 * **Machine Learning:** [Scikit-Learn](https://scikit-learn.org/) (Random Forest)
 * **Data Manipulation:** [Pandas](https://pandas.pydata.org/), NumPy
 * **Model Serialization:** Joblib
+* **Styling:** Custom CSS (Glassmorphism, CSS Animations)
+
 ---
 
 ## 📂 Project Structure
@@ -32,6 +34,10 @@ student-performance-prediction/
 ├── app.py                              # Main Streamlit application script
 ├── data/
 │   └── StudentPerformanceFactors.csv   # Dataset used for training
-├── model/
-│   └── student_model.pkl               # Auto-generated saved model (created on first run)
+├── notebooks/                          # Jupyter notebooks and experimental models
+│   ├── model/                          # Directory containing serialized model artifacts
+│   │   ├── encoders.pkl                # Saved encoders/scalers for data preprocessing
+│   │   ├── features.pkl                # Saved feature names/order for the model
+│   │   └── student_model.pkl           # Saved Machine Learning model
+│   └── student_performance.ipynb       # Main notebook for data exploration and training
 └── README.md                           # Project documentation
