@@ -32,6 +32,7 @@ The app features a modern **Glassmorphism UI** with an animated gradient backgro
 student-performance-prediction/
 │
 ├── app.py                              # Main Streamlit application script
+├── requirements.txt                    # Project dependencies
 ├── data/
 │   └── StudentPerformanceFactors.csv   # Dataset used for training
 ├── notebooks/                          # Jupyter notebooks and experimental models
