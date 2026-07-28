@@ -22,8 +22,6 @@ The app features a modern **Glassmorphism UI** with an animated gradient backgro
 * **Machine Learning:** [Scikit-Learn](https://scikit-learn.org/) (Random Forest)
 * **Data Manipulation:** [Pandas](https://pandas.pydata.org/), NumPy
 * **Model Serialization:** Joblib
-* **Styling:** Custom CSS (Glassmorphism, CSS Animations)
-
 ---
 
 ## 📂 Project Structure
